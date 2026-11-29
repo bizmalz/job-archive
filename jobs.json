@@ -1,5 +1,15 @@
 [
  {
+  "title": "QA engineer - Cover",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/742c2f9033?utm_source=weekly_channel_digest",
+  "posted": "2026-11-29",
+  "first_seen": "2026-11-29T22:37:32+00:00",
+  "verdict": "needs_look",
+  "reason": "evidence check failed: quote not found in posting: Experience with manual testing"
+ },
+ {
   "title": "DataPath Test Team Leader",
   "company": "INFINIDAT",
   "location": "Herzliya",
@@ -8,6 +18,16 @@
   "first_seen": "2026-11-29T09:02:12+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: advantage"
+ },
+ {
+  "title": "Electrical engineering, Software testing, System integration, Problem solving, Communication, Flexibility, Adaptability",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/2c6428985a?utm_source=telegram",
+  "posted": "2026-11-26",
+  "first_seen": "2026-11-29T22:37:32+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
  },
  {
   "title": "Test & Evaluation Lead",
@@ -30,6 +50,26 @@
   "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
+  "title": "Integration engineer",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/9d0a0000c2?utm_source=telegram",
+  "posted": "2026-11-25",
+  "first_seen": "2026-11-29T22:37:32+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
+  "title": "MATLAB, Python, Material testing, Documentation, Teamwork, Communication",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/a930ea4fe6?utm_source=telegram",
+  "posted": "2026-11-25",
+  "first_seen": "2026-11-29T22:37:31+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
   "title": "Field Integration Engineer",
   "company": "Regulus",
   "location": "Haifa",
@@ -38,6 +78,26 @@
   "first_seen": "2026-11-25T09:05:54+00:00",
   "verdict": "needs_look",
   "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
+  "title": "Quality assurance engineer",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/f10b431c76?utm_source=telegram",
+  "posted": "2026-11-24",
+  "first_seen": "2026-11-29T22:37:31+00:00",
+  "verdict": "needs_look",
+  "reason": "model is unsure (automation=not_mentioned, confidence=low)"
+ },
+ {
+  "title": "QA - hebrew",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/e4bd465093?utm_source=telegram",
+  "posted": "2026-11-24",
+  "first_seen": "2026-11-29T22:37:31+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
   "title": "Validation Engineer",
@@ -80,6 +140,26 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
+  "title": "QA engineer",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/915c4b91dc?utm_source=telegram",
+  "posted": "2026-11-19",
+  "first_seen": "2026-11-29T22:37:33+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
+ },
+ {
+  "title": "Manual Testing, Bug Reporting, Test Planning, English Proficiency, Attention to detail, Teamwork, Communication",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/e74ec29302?utm_source=telegram",
+  "posted": "2026-11-19",
+  "first_seen": "2026-11-29T22:37:33+00:00",
+  "verdict": "needs_look",
+  "reason": "model is unsure (automation=not_mentioned, confidence=low)"
+ },
+ {
   "title": "Senior System Integration Engineer",
   "company": "SolarEdge",
   "location": "Modi'in",
@@ -98,6 +178,36 @@
   "first_seen": "2026-11-19T12:04:36+00:00",
   "verdict": "match",
   "reason": "second opinion agrees: manual QA; automation: not_mentioned"
+ },
+ {
+  "title": "Poker QA engineer",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/41d32ed5e9?utm_source=telegram",
+  "posted": "2026-11-18",
+  "first_seen": "2026-11-29T22:37:33+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
+ },
+ {
+  "title": "Junior QA engineer- manual",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/7c15709426?utm_source=telegram",
+  "posted": "2026-11-18",
+  "first_seen": "2026-11-29T22:37:32+00:00",
+  "verdict": "match",
+  "reason": "manual QA; automation: not_mentioned"
+ },
+ {
+  "title": "Digital Design, Verification, Lab Debugging, Oscilloscopes, Teamwork, Communication",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/e61d2ea8cc?utm_source=telegram",
+  "posted": "2026-11-18",
+  "first_seen": "2026-11-29T22:37:32+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
  },
  {
   "title": "Quality Audits & Processes Engineer",
@@ -128,6 +238,16 @@
   "first_seen": "2026-11-17T15:01:54+00:00",
   "verdict": "needs_look",
   "reason": "evidence check failed: quote not found in posting: 1-2 years of experience of manual and automation tests for m"
+ },
+ {
+  "title": "System and integration engineer 2560",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/73c5a9b376?utm_source=telegram",
+  "posted": "2026-11-16",
+  "first_seen": "2026-11-29T22:37:34+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
  },
  {
   "title": "Quality Operation Specialist",
@@ -168,6 +288,16 @@
   "first_seen": "2026-11-16T00:02:19+00:00",
   "verdict": "match",
   "reason": "second opinion agrees: manual QA; automation: advantage"
+ },
+ {
+  "title": "Manual software tester -iaf simulator instructor - Qualitest",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/6c01c5afb4?utm_source=weekly_channel_digest",
+  "posted": "2026-11-15",
+  "first_seen": "2026-11-29T22:37:33+00:00",
+  "verdict": "needs_look",
+  "reason": "evidence check failed: quote not found in posting: 5 years of experience"
  },
  {
   "title": "Senior Digital Verification Engineer",
@@ -608,6 +738,16 @@
   "first_seen": "2026-11-11T18:27:47+00:00",
   "verdict": "needs_look",
   "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
+  "title": "AI npu integration & validation engineer",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/de0eb4dbe1?utm_source=telegram",
+  "posted": "2026-11-10",
+  "first_seen": "2026-11-29T22:37:33+00:00",
+  "verdict": "needs_look",
+  "reason": "model is unsure (automation=not_mentioned, confidence=low)"
  },
  {
   "title": "Software Quality Engineer",
