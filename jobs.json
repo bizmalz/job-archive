@@ -300,16 +300,6 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
-  "title": "QA Performance / COST team",
-  "company": "Tufin",
-  "location": "Tel Aviv, Hybrid",
-  "url": "https://www.comeet.com/jobs/tufin/A1.00B/qa-performance--cost-team/A0.371",
-  "posted": "",
-  "first_seen": "2026-11-11T20:41:17+00:00",
-  "verdict": "match",
-  "reason": "manual QA; automation: advantage"
- },
- {
   "title": "Mid-Level Integration Engineer",
   "company": "Spinomenal",
   "location": "Israel",
