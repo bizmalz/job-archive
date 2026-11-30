@@ -480,26 +480,6 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
-  "title": "Program Quality Engineer",
-  "company": "DRS RADA TECHNOLOGIES",
-  "location": "Netanya",
-  "url": "https://www.comeet.com/jobs/rada/73.009/program-quality-engineer/7A.467",
-  "posted": "",
-  "first_seen": "2026-11-11T20:40:44+00:00",
-  "verdict": "match",
-  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
- },
- {
-  "title": "QA Engineer",
-  "company": "DRS RADA TECHNOLOGIES",
-  "location": "Netanya",
-  "url": "https://www.comeet.com/jobs/rada/73.009/qa-engineer/6E.470",
-  "posted": "",
-  "first_seen": "2026-11-11T20:40:44+00:00",
-  "verdict": "needs_look",
-  "reason": "evidence check failed: quote not found in posting: An advantage, not a requirement: Hands-on experience with te"
- },
- {
   "title": "Quantum Control Systems Engineer (Application Validation Team)",
   "company": "Quantum Machines",
   "location": "Israel, Tel Aviv Office",
