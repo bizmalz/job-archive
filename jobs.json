@@ -1,5 +1,15 @@
 [
  {
+  "title": "Product quality engineer - Philips",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/93ad43d0c8?utm_source=missed_channel_digest",
+  "posted": "2026-12-02",
+  "first_seen": "2026-12-02T15:20:23+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
   "title": "Field Testing Engineer",
   "company": "Regulus",
   "location": "Haifa",
@@ -450,6 +460,16 @@
   "reason": "manual QA; automation: advantage"
  },
  {
+  "title": "Junior System Integration Engineer",
+  "company": "Parallel Wireless",
+  "location": "Kfar Saba, Israel",
+  "url": "https://jobs.lever.co/parallelwireless/56786ab6-bdb3-41f2-b749-b77b7c834ef2",
+  "posted": "",
+  "first_seen": "2026-11-11T20:41:47+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
   "title": "Senior Verification Engineer",
   "company": "Wiliot",
   "location": "Israel - Caesarea",
@@ -730,10 +750,10 @@
   "reason": "model is unsure (automation=advantage, confidence=low)"
  },
  {
-  "title": "QA E2E Engineer",
+  "title": "QA E2E Engineer- ACO",
   "company": "DRIVENETS",
   "location": "Raanana, Israel",
-  "url": "https://www.comeet.com/jobs/drivenets/72.006/qa-e2e-engineer/51.859",
+  "url": "https://www.comeet.com/jobs/drivenets/72.006/qa-e2e-engineer--aco/51.859",
   "posted": "",
   "first_seen": "2026-11-11T18:27:49+00:00",
   "verdict": "match",
