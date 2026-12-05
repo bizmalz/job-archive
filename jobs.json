@@ -30,16 +30,6 @@
   "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
-  "title": "QA & Automation Team Lead",
-  "company": "INFINIDAT",
-  "location": "Herzliya",
-  "url": "https://www.comeet.com/jobs/infinidat/D6.003/qa--automation-team-lead/C5.579",
-  "posted": "",
-  "first_seen": "2026-11-30T12:02:50+00:00",
-  "verdict": "match",
-  "reason": "second opinion agrees: manual QA; automation: advantage"
- },
- {
   "title": "Software QA Engineer (Manual Testing)",
   "company": "Camtek",
   "location": "Migdal Haemek",
@@ -400,16 +390,6 @@
   "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
-  "title": "Junior Embedded Software & Integration Engineer",
-  "company": "Mentee Robotics",
-  "location": "Herzliya",
-  "url": "https://www.comeet.com/jobs/mentee_robotics/6A.002/junior-embedded-software--integration-engineer/1B.470",
-  "posted": "",
-  "first_seen": "2026-11-11T20:42:58+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
- },
- {
   "title": "QA Team Lead – Cyber & AI",
   "company": "Dream",
   "location": "TLV - ISR",
@@ -638,16 +618,6 @@
   "first_seen": "2026-11-11T20:39:53+00:00",
   "verdict": "match",
   "reason": "second opinion agrees: manual QA; automation: advantage"
- },
- {
-  "title": "Scale Testing Team Leader",
-  "company": "INFINIDAT",
-  "location": "Herzliya",
-  "url": "https://www.comeet.com/jobs/infinidat/D6.003/scale-testing-team-leader/4C.D6F",
-  "posted": "",
-  "first_seen": "2026-11-11T20:39:53+00:00",
-  "verdict": "match",
-  "reason": "manual QA; automation: not_mentioned"
  },
  {
   "title": "QA Engineer",
