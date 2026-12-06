@@ -370,16 +370,6 @@
   "reason": "manual QA; automation: advantage"
  },
  {
-  "title": "Mobile QA Engineer",
-  "company": "Paragon",
-  "location": "Israel",
-  "url": "https://www.comeet.com/jobs/paragon/76.006/mobile-qa-engineer/D5.C5C",
-  "posted": "",
-  "first_seen": "2026-11-11T20:43:10+00:00",
-  "verdict": "match",
-  "reason": "manual QA; automation: not_mentioned"
- },
- {
   "title": "System Integration Engineer- Contract",
   "company": "MSD Animal Health Technology Labs",
   "location": "Netanya",
@@ -760,14 +750,14 @@
   "reason": "evidence check failed: quote not found in posting: 5 years of experience"
  },
  {
-  "title": "Senior Quality Specialist",
-  "company": "Aidoc",
-  "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-  "url": "https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5000297101",
-  "posted": "2026-10-08",
-  "first_seen": "2026-11-11T20:41:33+00:00",
+  "title": "QA Engineer, Salesforce",
+  "company": "JFrog",
+  "location": "Tel Aviv, Israel",
+  "url": "https://join.jfrog.com/job/?job=8302975&gh_jid=8302975",
+  "posted": "2026-10-21",
+  "first_seen": "2026-12-06T12:00:08+00:00",
   "verdict": "match",
-  "reason": "manual QA; automation: not_mentioned"
+  "reason": "manual QA; automation: advantage"
  },
  {
   "title": "Field Systems & Integration Engineer - DDRF (Rayzone Group Subsidiary )",
