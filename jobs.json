@@ -280,16 +280,6 @@
   "reason": "evidence check failed: quote not found in posting: 1-2 years of experience of manual and automation tests for m"
  },
  {
-  "title": "System and integration engineer 2560",
-  "company": "טלגרם - secretjuniordevelopers",
-  "location": "",
-  "url": "https://secrethunter.io/jobz/73c5a9b376?utm_source=telegram",
-  "posted": "2026-11-16",
-  "first_seen": "2026-11-29T22:37:34+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
- },
- {
   "title": "Quality Operation Specialist",
   "company": "Insightec",
   "location": "Israel, Haifa",
