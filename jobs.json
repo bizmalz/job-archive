@@ -730,16 +730,6 @@
   "reason": "evidence check failed: quote not found in posting: 5 years of experience"
  },
  {
-  "title": "QA Engineer, Salesforce",
-  "company": "JFrog",
-  "location": "Tel Aviv, Israel",
-  "url": "https://join.jfrog.com/job/?job=8302975&gh_jid=8302975",
-  "posted": "2026-10-21",
-  "first_seen": "2026-12-06T12:00:08+00:00",
-  "verdict": "match",
-  "reason": "manual QA; automation: advantage"
- },
- {
   "title": "Field Systems & Integration Engineer - DDRF (Rayzone Group Subsidiary )",
   "company": "Rayzone Group",
   "location": "Tel Aviv-Yafo, Israel",
