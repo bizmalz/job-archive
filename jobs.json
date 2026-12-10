@@ -1,5 +1,25 @@
 [
  {
+  "title": "R&D Integration Engineer",
+  "company": "UVeye",
+  "location": "Tel Aviv",
+  "url": "https://www.comeet.com/jobs/uveye/92.00F/rd-integration-engineer/8E.47F",
+  "posted": "",
+  "first_seen": "2026-12-10T21:04:19+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
+ },
+ {
+  "title": "Applications engineer – verification & AI solutions - Ansys",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/e12ba93d53?utm_source=missed_channel_digest",
+  "posted": "2026-12-09",
+  "first_seen": "2026-12-10T21:00:33+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
   "title": "Product quality engineer - Philips",
   "company": "טלגרם - secretjuniordevelopers",
   "location": "",
@@ -338,6 +358,16 @@
   "first_seen": "2026-11-11T20:43:19+00:00",
   "verdict": "needs_look",
   "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
+  "title": "QA Engineer",
+  "company": "Realplay",
+  "location": "Tel Aviv Site",
+  "url": "https://www.comeet.com/jobs/realplay/9A.003/qa-engineer/D2.377",
+  "posted": "",
+  "first_seen": "2026-11-11T20:43:17+00:00",
+  "verdict": "match",
+  "reason": "manual QA; automation: advantage"
  },
  {
   "title": "System Integration Engineer- Contract",
