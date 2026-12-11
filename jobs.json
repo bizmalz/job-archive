@@ -300,16 +300,6 @@
   "reason": "evidence check failed: quote not found in posting: 1-2 years of experience of manual and automation tests for m"
  },
  {
-  "title": "Quality Operation Specialist",
-  "company": "Insightec",
-  "location": "Israel, Haifa",
-  "url": "https://www.comeet.com/jobs/insightec/4A.004/quality-operation-specialist/D5.570",
-  "posted": "",
-  "first_seen": "2026-11-16T21:01:48+00:00",
-  "verdict": "match",
-  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
- },
- {
   "title": "QA Engineer",
   "company": "Mer Group",
   "location": "Or Yehuda",
@@ -738,16 +728,6 @@
   "first_seen": "2026-11-11T18:27:47+00:00",
   "verdict": "needs_look",
   "reason": "title looked like QA but the model says another kind of role"
- },
- {
-  "title": "Software Quality Engineer",
-  "company": "Ping Identity",
-  "location": "Israel",
-  "url": "https://job-boards.greenhouse.io/pingidentity/jobs/8904103002",
-  "posted": "2026-10-28",
-  "first_seen": "2026-11-11T18:27:29+00:00",
-  "verdict": "needs_look",
-  "reason": "evidence check failed: quote not found in posting: 5 years of experience"
  },
  {
   "title": "Field Systems & Integration Engineer - DDRF (Rayzone Group Subsidiary )",
