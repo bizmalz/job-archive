@@ -1,5 +1,15 @@
 [
  {
+  "title": "Software QA",
+  "company": "Alma Lasers",
+  "location": "Caesarea",
+  "url": "https://www.comeet.com/jobs/almalasers/67.006/software-qa/71.672",
+  "posted": "",
+  "first_seen": "2026-12-15T00:03:54+00:00",
+  "verdict": "match",
+  "reason": "manual QA; automation: advantage"
+ },
+ {
   "title": "Applications engineer – verification & AI solutions - Ansys",
   "company": "טלגרם - secretjuniordevelopers",
   "location": "",
@@ -118,6 +128,16 @@
   "first_seen": "2026-11-29T22:37:31+00:00",
   "verdict": "needs_look",
   "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
+  "title": "Integration Engineer",
+  "company": "Parallel Wireless",
+  "location": "Kfar Saba, Israel",
+  "url": "https://jobs.lever.co/parallelwireless/5c55c6d5-6e4e-4c4a-9be6-f32fd2ab2100",
+  "posted": "",
+  "first_seen": "2026-11-25T12:03:55+00:00",
+  "verdict": "match",
+  "reason": "manual QA; automation: advantage"
  },
  {
   "title": "Field Integration Engineer",
