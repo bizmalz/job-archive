@@ -430,16 +430,6 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
-  "title": "Mid-Level Integration Engineer",
-  "company": "Spinomenal",
-  "location": "Israel",
-  "url": "https://www.comeet.com/jobs/spinomenal/99.008/mid-level-integration-engineer/1F.071",
-  "posted": "",
-  "first_seen": "2026-11-11T20:41:05+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
- },
- {
   "title": "Quantum Control Systems Engineer (Application Validation Team)",
   "company": "Quantum Machines",
   "location": "Israel, Tel Aviv Office",
