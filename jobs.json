@@ -710,16 +710,6 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
-  "title": "QA & Automation Engineer",
-  "company": "Canopy",
-  "location": "Tel Aviv, Israel ",
-  "url": "https://job-boards.greenhouse.io/canopycare/jobs/5285235008",
-  "posted": "2026-06-28",
-  "first_seen": "2026-11-11T20:43:35+00:00",
-  "verdict": "match",
-  "reason": "manual QA; automation: advantage"
- },
- {
   "title": "QA Team Leader",
   "company": "Armis",
   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
