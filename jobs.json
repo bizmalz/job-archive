@@ -220,16 +220,6 @@
   "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
-  "title": "RT embedded SW/ FW verification engineer",
-  "company": "abra",
-  "location": "Center",
-  "url": "https://www.comeet.com/jobs/abra_rnd/15.007/rt-embedded-sw-fw-verification-engineer/69.57D",
-  "posted": "",
-  "first_seen": "2026-11-23T12:00:56+00:00",
-  "verdict": "match",
-  "reason": "second opinion agrees: manual QA; automation: advantage"
- },
- {
   "title": "Integration & Validation Engineer",
   "company": "Parallel Wireless",
   "location": "Kfar Saba, Israel",
@@ -418,16 +408,6 @@
   "first_seen": "2026-11-11T20:41:47+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: advantage"
- },
- {
-  "title": "Junior System Integration Engineer",
-  "company": "Parallel Wireless",
-  "location": "Kfar Saba, Israel",
-  "url": "https://jobs.lever.co/parallelwireless/56786ab6-bdb3-41f2-b749-b77b7c834ef2",
-  "posted": "",
-  "first_seen": "2026-11-11T20:41:47+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
  },
  {
   "title": "Senior Verification Engineer",
@@ -628,46 +608,6 @@
   "first_seen": "2026-11-11T20:38:58+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: not_mentioned"
- },
- {
-  "title": "Quality Engineer",
-  "company": "abra",
-  "location": "Center",
-  "url": "https://www.comeet.com/jobs/abra_rnd/15.007/quality-engineer/5A.667",
-  "posted": "",
-  "first_seen": "2026-11-11T20:38:58+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
- },
- {
-  "title": "Integration Engineer",
-  "company": "abra",
-  "location": "Center",
-  "url": "https://www.comeet.com/jobs/abra_rnd/15.007/integration-engineer/3D.276",
-  "posted": "",
-  "first_seen": "2026-11-11T20:38:58+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
- },
- {
-  "title": "Experienced Integration Engineer",
-  "company": "abra",
-  "location": "Center",
-  "url": "https://www.comeet.com/jobs/abra_rnd/15.007/experienced-integration-engineer/1C.271",
-  "posted": "",
-  "first_seen": "2026-11-11T20:38:58+00:00",
-  "verdict": "match",
-  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
- },
- {
-  "title": "Integration Engineer / System Engineer",
-  "company": "abra",
-  "location": "Center",
-  "url": "https://www.comeet.com/jobs/abra_rnd/15.007/integration-engineer--system-engineer/0C.F64",
-  "posted": "",
-  "first_seen": "2026-11-11T20:38:58+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
  },
  {
   "title": "System Validation Engineer",
