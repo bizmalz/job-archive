@@ -1,5 +1,15 @@
 [
  {
+  "title": "Quality Assurance Engineer",
+  "company": "ACS Motion Control",
+  "location": "ACS Motion Control Israel (HQ)",
+  "url": "https://www.comeet.com/jobs/ACS/14.000/quality-assurance-engineer/1E.D3D",
+  "posted": "",
+  "first_seen": "2026-12-20T15:01:02+00:00",
+  "verdict": "match",
+  "reason": "manual QA; automation: not_mentioned"
+ },
+ {
   "title": "Integration Engineer",
   "company": "SolarEdge",
   "location": "Modi'in",
@@ -68,6 +78,16 @@
   "first_seen": "2026-12-15T00:03:54+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: advantage"
+ },
+ {
+  "title": "R&D Integration Engineer",
+  "company": "UVeye",
+  "location": "Tel Aviv",
+  "url": "https://www.comeet.com/jobs/uveye/92.00F/rd-integration-engineer/8E.47F",
+  "posted": "",
+  "first_seen": "2026-12-10T21:04:19+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
   "title": "Applications engineer – verification & AI solutions - Ansys",
@@ -338,16 +358,6 @@
   "first_seen": "2026-11-16T00:02:19+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: advantage"
- },
- {
-  "title": "Senior Digital Verification Engineer",
-  "company": "Samsung Research and Development Center Israel",
-  "location": "Samsung Israel R&D Center- SIRC",
-  "url": "https://www.comeet.com/jobs/samsung/D4.005/senior-digital-verification-engineer/E2.374",
-  "posted": "",
-  "first_seen": "2026-11-11T20:43:22+00:00",
-  "verdict": "needs_look",
-  "reason": "evidence check failed: quote not found in posting: At least : 4 years of hands-on experience in VLSI verificati"
  },
  {
   "title": "System Integration Engineer",
