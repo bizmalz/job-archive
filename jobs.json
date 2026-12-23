@@ -280,16 +280,6 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
-  "title": "Quality assurance engineer",
-  "company": "טלגרם - secretjuniordevelopers",
-  "location": "",
-  "url": "https://secrethunter.io/jobz/f10b431c76?utm_source=telegram",
-  "posted": "2026-11-24",
-  "first_seen": "2026-11-29T22:37:31+00:00",
-  "verdict": "needs_look",
-  "reason": "model is unsure (automation=not_mentioned, confidence=low)"
- },
- {
   "title": "Validation Engineer",
   "company": "Camtek",
   "location": "Migdal Haemek",
