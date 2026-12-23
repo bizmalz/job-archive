@@ -1,5 +1,15 @@
 [
  {
+  "title": "QA Engineer",
+  "company": "SafeBreach",
+  "location": "Tel Aviv",
+  "url": "https://job-boards.greenhouse.io/safebreach/jobs/4549642009",
+  "posted": "2026-12-23",
+  "first_seen": "2026-12-23T18:05:15+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
+ },
+ {
   "title": "Integration engineer - Parallel Wireless",
   "company": "טלגרם - secretjuniordevelopers",
   "location": "",
@@ -338,16 +348,6 @@
   "first_seen": "2026-11-17T18:00:27+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: advantage"
- },
- {
-  "title": "Automation SW QA engineer",
-  "company": "Insightec",
-  "location": "Israel, Kiryat Ono",
-  "url": "https://www.comeet.com/jobs/insightec/4A.004/automation-sw-qa-engineer/66.574",
-  "posted": "",
-  "first_seen": "2026-11-17T15:01:54+00:00",
-  "verdict": "needs_look",
-  "reason": "evidence check failed: quote not found in posting: 1-2 years of experience of manual and automation tests for m"
  },
  {
   "title": "QA Engineer",
