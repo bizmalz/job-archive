@@ -1,5 +1,15 @@
 [
  {
+  "title": "Senior ML Engineer (Search Quality)",
+  "company": "טלגרם - israjobs",
+  "location": "",
+  "url": "https://goo.su/JqlvDD",
+  "posted": "2026-12-24",
+  "first_seen": "2026-12-24T18:00:20+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
   "title": "Quality Engineer- Kinetics",
   "company": "Kela Technologies",
   "location": "",
@@ -58,6 +68,16 @@
   "first_seen": "2026-12-21T21:00:05+00:00",
   "verdict": "needs_look",
   "reason": "model is unsure (automation=unclear, confidence=low)"
+ },
+ {
+  "title": "QA & Automation Specialist",
+  "company": "Overwolf",
+  "location": "Overwolf's lair",
+  "url": "https://www.comeet.com/jobs/overwolf/B1.001/qa--automation-specialist/A2.775",
+  "posted": "",
+  "first_seen": "2026-12-21T18:03:54+00:00",
+  "verdict": "match",
+  "reason": "manual QA; automation: advantage"
  },
  {
   "title": "Software QA Engineer",
@@ -258,16 +278,6 @@
   "first_seen": "2026-11-26T09:01:45+00:00",
   "verdict": "match",
   "reason": "second opinion agrees: manual QA; automation: not_mentioned"
- },
- {
-  "title": "Integration engineer",
-  "company": "טלגרם - secretjuniordevelopers",
-  "location": "",
-  "url": "https://secrethunter.io/jobz/9d0a0000c2?utm_source=telegram",
-  "posted": "2026-11-25",
-  "first_seen": "2026-11-29T22:37:32+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
  },
  {
   "title": "Field Integration Engineer",
