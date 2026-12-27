@@ -1,5 +1,15 @@
 [
  {
+  "title": "Verification engineer",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/ae9b823b58?utm_source=telegram",
+  "posted": "2026-12-27",
+  "first_seen": "2026-12-27T21:00:09+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: advantage"
+ },
+ {
   "title": "QA cloud - Ness Technologies | נס טכנולוגיות",
   "company": "טלגרם - secretjuniordevelopers",
   "location": "",
@@ -30,16 +40,6 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
-  "title": "QA Engineer",
-  "company": "Check Point Software Technologies",
-  "location": "Tel Aviv-Yafo, , Israel",
-  "url": "https://jobs.smartrecruiters.com/checkpointsoftwaretechnologies2/744000168918419",
-  "posted": "2026-12-24",
-  "first_seen": "2026-12-24T21:00:16+00:00",
-  "verdict": "match",
-  "reason": "manual QA; automation: advantage"
- },
- {
   "title": "Senior ML Engineer (Search Quality)",
   "company": "טלגרם - israjobs",
   "location": "",
@@ -58,16 +58,6 @@
   "first_seen": "2026-12-24T15:03:47+00:00",
   "verdict": "needs_look",
   "reason": "title looked like QA but the model says another kind of role"
- },
- {
-  "title": "QA Engineer",
-  "company": "SafeBreach",
-  "location": "Tel Aviv",
-  "url": "https://job-boards.greenhouse.io/safebreach/jobs/4549642009",
-  "posted": "2026-12-23",
-  "first_seen": "2026-12-23T18:05:15+00:00",
-  "verdict": "match",
-  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
   "title": "Integration engineer - Parallel Wireless",
