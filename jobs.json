@@ -1,5 +1,25 @@
 [
  {
+  "title": "Design Quality Engineer",
+  "company": "Eitan Medical",
+  "location": "Israel, Netanya",
+  "url": "https://www.comeet.com/jobs/eitanmedical/C6.00F/design-quality-engineer/78.775",
+  "posted": "",
+  "first_seen": "2026-12-28T15:07:12+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
+ },
+ {
+  "title": "Validation Engineer - Quantum Control Systems",
+  "company": "Quantum Machines",
+  "location": "Israel, Tel Aviv Office",
+  "url": "https://www.comeet.com/jobs/quantummachines/D6.000/validation-engineer---quantum-control-systems/B0.372",
+  "posted": "",
+  "first_seen": "2026-12-28T15:04:18+00:00",
+  "verdict": "match",
+  "reason": "manual QA; automation: advantage"
+ },
+ {
   "title": "DevOps Engineer - Build and Test Infrastructure",
   "company": "Ceva",
   "location": "Ra'anana, Israel (IL)",
