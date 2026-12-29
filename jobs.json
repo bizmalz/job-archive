@@ -1,5 +1,15 @@
 [
  {
+  "title": "Python, Generative AI, APIs, Databases, Git, Testing, Curiosity",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/7f6af598a7?utm_source=telegram",
+  "posted": "2026-12-29",
+  "first_seen": "2026-12-29T15:00:05+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
   "title": "Quality control engineer- junior",
   "company": "טלגרם - secretjuniordevelopers",
   "location": "",
@@ -288,16 +298,6 @@
   "first_seen": "2026-11-30T12:02:00+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: not_mentioned"
- },
- {
-  "title": "QA engineer - Cover",
-  "company": "טלגרם - secretjuniordevelopers",
-  "location": "",
-  "url": "https://secrethunter.io/jobz/742c2f9033?utm_source=weekly_channel_digest",
-  "posted": "2026-11-29",
-  "first_seen": "2026-11-29T22:37:32+00:00",
-  "verdict": "needs_look",
-  "reason": "evidence check failed: quote not found in posting: Experience with manual testing"
  },
  {
   "title": "DataPath Test Team Leader",
