@@ -480,16 +480,6 @@
   "reason": "title looked like QA but the model says another kind of role"
  },
  {
-  "title": "QA Engineer",
-  "company": "Realplay",
-  "location": "Tel Aviv Site",
-  "url": "https://www.comeet.com/jobs/realplay/9A.003/qa-engineer/D2.377",
-  "posted": "",
-  "first_seen": "2026-11-11T20:43:17+00:00",
-  "verdict": "match",
-  "reason": "manual QA; automation: advantage"
- },
- {
   "title": "System Integration Engineer- Contract",
   "company": "MSD Animal Health Technology Labs",
   "location": "Netanya",
@@ -548,16 +538,6 @@
   "first_seen": "2026-11-11T20:41:47+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: advantage"
- },
- {
-  "title": "Logic Digital Verification Engineer",
-  "company": "Wiliot",
-  "location": "Israel - Caesarea",
-  "url": "https://www.comeet.com/jobs/wiliot/F6.003/logic-digital-verification-engineer/2A.F46",
-  "posted": "",
-  "first_seen": "2026-11-11T20:41:29+00:00",
-  "verdict": "needs_look",
-  "reason": "title looked like QA but the model says another kind of role"
  },
  {
   "title": "Quantum Control Systems Engineer (Application Validation Team)",
