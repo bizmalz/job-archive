@@ -1,5 +1,25 @@
 [
  {
+  "title": "Junior QA Automation Engineer",
+  "company": "ryze beyond",
+  "location": "Yitzhak Sadeh St 8, Tel Aviv-Yafo, 30th floor",
+  "url": "https://www.comeet.com/jobs/ryzebeyond/37.006/junior-qa-automation-engineer/2A.77B",
+  "posted": "",
+  "first_seen": "2026-12-31T15:04:30+00:00",
+  "verdict": "needs_look",
+  "reason": "evidence check failed: quote not found in posting: Participate in various types of testing, including functiona"
+ },
+ {
+  "title": "QA tester temporary position",
+  "company": "טלגרם - secretjuniordevelopers",
+  "location": "",
+  "url": "https://secrethunter.io/jobz/cd7f4aeb0e?utm_source=telegram",
+  "posted": "2026-12-31",
+  "first_seen": "2026-12-31T15:00:06+00:00",
+  "verdict": "match",
+  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
+ },
+ {
   "title": "QA Tester Temporary Position",
   "company": "Maytronics",
   "location": "Israel - kibbutz Yizre'el",
@@ -278,16 +298,6 @@
   "first_seen": "2026-12-15T00:03:54+00:00",
   "verdict": "match",
   "reason": "manual QA; automation: advantage"
- },
- {
-  "title": "R&D Integration Engineer",
-  "company": "UVeye",
-  "location": "Tel Aviv",
-  "url": "https://www.comeet.com/jobs/uveye/92.00F/rd-integration-engineer/8E.47F",
-  "posted": "",
-  "first_seen": "2026-12-10T21:04:19+00:00",
-  "verdict": "match",
-  "reason": "second opinion agrees: manual QA; automation: not_mentioned"
  },
  {
   "title": "Applications engineer – verification & AI solutions - Ansys",
