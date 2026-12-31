@@ -1,5 +1,15 @@
 [
  {
+  "title": "QA Tester Temporary Position",
+  "company": "Maytronics",
+  "location": "Israel - kibbutz Yizre'el",
+  "url": "https://www.comeet.com/jobs/maytronics/E3.008/qa-tester-temporary-position/99.77C",
+  "posted": "",
+  "first_seen": "2026-12-31T12:08:04+00:00",
+  "verdict": "needs_look",
+  "reason": "evidence check failed: quote not found in posting: 5"
+ },
+ {
   "title": "Python, Generative AI, APIs, Databases, Git, Testing, Curiosity",
   "company": "טלגרם - secretjuniordevelopers",
   "location": "",
@@ -76,6 +86,16 @@
   "url": "https://secrethunter.io/jobz/8b8ba4eee4?utm_source=telegram",
   "posted": "2026-12-26",
   "first_seen": "2026-12-27T00:00:06+00:00",
+  "verdict": "needs_look",
+  "reason": "title looked like QA but the model says another kind of role"
+ },
+ {
+  "title": "Field Test & Integration Engineer",
+  "company": "Kela Technologies",
+  "location": "Tel aviv",
+  "url": "https://www.comeet.com/jobs/kelatechnologies/2A.007/field-test--integration-engineer/B7.778",
+  "posted": "",
+  "first_seen": "2026-12-26T21:02:25+00:00",
   "verdict": "needs_look",
   "reason": "title looked like QA but the model says another kind of role"
  },
